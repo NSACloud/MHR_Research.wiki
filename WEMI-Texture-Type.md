@@ -1,16 +1,16 @@
 ![](https://github.com/NSACloud/MHR_Research/blob/main/images/placeholder.png)
 ### Format Types
-`placeholdertype`
+`Astc6x6UnormSrgb`
 
 ### Channel Info
-| Channel | Function      |
-|---------|---------------|
-| Red     | Unknown       |
-| Green   | Unknown       |
-| Blue    | Unknown       |
-| Alpha   | Unknown       |
+| Channel | Function         |
+|---------|------------------|
+| Red     | Color Red        |
+| Green   | Color Green      |
+| Blue    | Color Blue       |
+| Alpha   | Unknown          |  
 
 ## Notes:
-Placeholder.
+Used on charge blade, controls emission. Weapon material files have a useWEMI flag.
 
 Testing needed.
