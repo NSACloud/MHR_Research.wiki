@@ -9,12 +9,14 @@ This is where you can find information on textures types, formats and layouts fo
 
 The channel layouts are currently untested and unconfirmed. If you do test the channel layouts in game, let me know if they are correct.
 
-**Work in progress.**
+**Items marked with an asterisk are unconfirmed.**
+
+Work in progress.
 
 
 * [ALB](https://github.com/NSACloud/MHR_Research/wiki/ALB-Texture-Type)
 * [ALBA](https://github.com/NSACloud/MHR_Research/wiki/ALBA-Texture-Type)
-* [ALBD](https://github.com/NSACloud/MHR_Research/wiki/ALBD-Texture-Type)
+* [ALBD (Albedo, Metallic)](https://github.com/NSACloud/MHR_Research/wiki/ALBD-Texture-Type)
 * [ALP](https://github.com/NSACloud/MHR_Research/wiki/ALP-Texture-Type)
 * [ALPG](https://github.com/NSACloud/MHR_Research/wiki/ALPG-Texture-Type)
 * [CMM (Color Map Mask)](https://github.com/NSACloud/MHR_Research/wiki/CMM-Texture-Type)
