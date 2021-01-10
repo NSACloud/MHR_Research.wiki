@@ -1,6 +1,12 @@
 ![](https://github.com/NSACloud/MHR_Research/blob/main/images/placeholder.png)
 ### Format Types
-`placeholdertype`
+`Bc1Unorm`
+
+`Bc1UnormSrgb`
+
+`Bc4Unorm`
+
+`Bc5Unorm`
 
 ### Channel Info
 | Channel | Function      |
@@ -11,6 +17,6 @@
 | Alpha   | Unknown       |
 
 ## Notes:
-Placeholder.
+Format varies between files.
 
 Testing needed.
