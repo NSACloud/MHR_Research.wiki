@@ -1,16 +1,16 @@
 ![](https://github.com/NSACloud/MHR_Research/blob/main/images/placeholder.png)
 ### Format Types
-`placeholdertype`
+`Bc5Unorm`
 
 ### Channel Info
 | Channel | Function      |
 |---------|---------------|
-| Red     | Unknown       |
-| Green   | Unknown       |
-| Blue    | Unknown       |
-| Alpha   | Unknown       |
+| Red     | Direction X*  |
+| Green   | Direction Y*  |
+| Blue    | N/A           |
+| Alpha   | N/A           |
 
 ## Notes:
-Placeholder.
+Flow map, used for water and efx.
 
 Testing needed.
