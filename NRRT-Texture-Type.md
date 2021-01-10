@@ -1,16 +1,17 @@
-![](https://github.com/NSACloud/MHR_Research/blob/main/images/placeholder.png)
+![](https://github.com/NSACloud/MHR_Research/blob/main/images/Type_NRRT.png)
 ### Format Types
-`placeholdertype`
+`Bc7Unorm`
 
+`Astc6x6Unorm`
 ### Channel Info
-| Channel | Function      |
-|---------|---------------|
-| Red     | Unknown       |
-| Green   | Unknown       |
-| Blue    | Unknown       |
-| Alpha   | Unknown       |
+| Channel | Function               |
+|---------|------------------------|
+| Red     | Roughness*             |
+| Green   | Normal Y*              |
+| Blue    | Subsurface Scattering* |
+| Alpha   | Normal X*              |
 
 ## Notes:
-Placeholder.
+Normal map, roughness and subsurface. Materials use either NRMR or NRRT, not both.
 
 Testing needed.
