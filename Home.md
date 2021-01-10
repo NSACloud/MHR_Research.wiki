@@ -18,7 +18,7 @@ Work in progress.
 * [ALBA (Albedo) (With Alpha)](https://github.com/NSACloud/MHR_Research/wiki/ALBA-Texture-Type)
 * [ALBD (Albedo, Metallic*)](https://github.com/NSACloud/MHR_Research/wiki/ALBD-Texture-Type)
 * [ALP (Alpha Mask)](https://github.com/NSACloud/MHR_Research/wiki/ALP-Texture-Type)
-* [ALPG (Spritesheet](https://github.com/NSACloud/MHR_Research/wiki/ALPG-Texture-Type)
+* [ALPG (Spritesheet)](https://github.com/NSACloud/MHR_Research/wiki/ALPG-Texture-Type)
 * [CMM (Color Map Mask)](https://github.com/NSACloud/MHR_Research/wiki/CMM-Texture-Type)
 * [CubeMap](https://github.com/NSACloud/MHR_Research/wiki/CubeMap-Texture-Type)
 * [DEMI (Unknown)](https://github.com/NSACloud/MHR_Research/wiki/DEMI-Texture-Type)
