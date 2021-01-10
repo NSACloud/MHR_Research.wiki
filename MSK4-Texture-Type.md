@@ -1,6 +1,6 @@
 ![](https://github.com/NSACloud/MHR_Research/blob/main/images/placeholder.png)
 ### Format Types
-`placeholdertype`
+`Astc6x6Unorm`
 
 ### Channel Info
 | Channel | Function      |
@@ -11,6 +11,6 @@
 | Alpha   | Unknown       |
 
 ## Notes:
-Placeholder.
+Used on spritesheets, might be used to apply color to efx.
 
 Testing needed.
