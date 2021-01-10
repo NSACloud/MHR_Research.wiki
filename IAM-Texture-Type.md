@@ -1,16 +1,20 @@
 ![](https://github.com/NSACloud/MHR_Research/blob/main/images/placeholder.png)
 ### Format Types
-`placeholdertype`
+`Bc1UnormSrgb`
+
+`Bc7UnormSrgb`
+
+`Astc6x6UnormSrgb`
 
 ### Channel Info
 | Channel | Function      |
 |---------|---------------|
-| Red     | Unknown       |
-| Green   | Unknown       |
-| Blue    | Unknown       |
-| Alpha   | Unknown       |
+| Red     | Color Red     |
+| Green   | Color Green   |
+| Blue    | Color Blue    |
+| Alpha   | Transparency  |
 
 ## Notes:
-Placeholder.
+Used for UI textures. Does not contain mip maps.
 
 Testing needed.
