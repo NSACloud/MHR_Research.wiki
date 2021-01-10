@@ -1,16 +1,24 @@
-![](https://github.com/NSACloud/MHR_Research/blob/main/images/placeholder.png)
+![](https://github.com/NSACloud/MHR_Research/blob/main/images/Type_CMM.png)
 ### Format Types
-`placeholdertype`
+`Bc1Unorm`
+
+`Bc1UnormSrgb`
+
+`Bc4Unorm`
+
+`Astc6x6Unorm`
 
 ### Channel Info
-| Channel | Function      |
-|---------|---------------|
-| Red     | Unknown       |
-| Green   | Unknown       |
-| Blue    | Unknown       |
-| Alpha   | Unknown       |
+| Channel | Function             |
+|---------|----------------------|
+| Red     | Alpha Armor Pigment* |
+| Green   | Beta Armor Pigment*   |
+| Blue    | Unknown              |
+| Alpha   | N/A                  |
 
 ## Notes:
-Placeholder.
+CMM has multiple functions. It determines the dyable areas on armor. Unlike World, it also contains a very faint blue channel, it's use is unknown.
+
+Weapons do not use CMM unlike MHW, it's function on weapons has likely been replaced by EMI.
 
 Testing needed.
