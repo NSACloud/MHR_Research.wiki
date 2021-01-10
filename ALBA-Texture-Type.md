@@ -1,16 +1,24 @@
 ![](https://github.com/NSACloud/MHR_Research/blob/main/images/placeholder.png)
 ### Format Types
-`placeholdertype`
+`R8G8B8A8UnormSrgb`
+
+`Bc1UnormSrgb`
+
+`Bc3UnormSrgb`
+
+`Bc7UnormSrgb`
+
+`Astc6x6UnormSrgb`
 
 ### Channel Info
 | Channel | Function      |
 |---------|---------------|
-| Red     | Unknown       |
-| Green   | Unknown       |
-| Blue    | Unknown       |
-| Alpha   | Unknown       |
+| Red     | Color Red     |
+| Green   | Color Green   |
+| Blue    | Color Blue    |
+| Alpha   | Transparency  |
 
 ## Notes:
-Placeholder.
+Albedo with alpha channel as transparency. Used for hair and decals.
 
 Testing needed.
