@@ -1,4 +1,4 @@
-![](https://github.com/NSACloud/MHR_Research/blob/main/images/placeholder.png)
+![](https://github.com/NSACloud/MHR_Research/blob/main/images/Type_ALB.png)
 ### Format Types
 `Bc1UnormSrgb`
 
