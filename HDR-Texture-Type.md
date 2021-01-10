@@ -1,6 +1,6 @@
 ![](https://github.com/NSACloud/MHR_Research/blob/main/images/placeholder.png)
 ### Format Types
-`placeholdertype`
+`R8G8B8A8Unorm`
 
 ### Channel Info
 | Channel | Function      |
@@ -11,6 +11,5 @@
 | Alpha   | Unknown       |
 
 ## Notes:
-Placeholder.
-
+Texture consists of 8 images.
 Testing needed.
