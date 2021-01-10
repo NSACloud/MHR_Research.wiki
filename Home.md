@@ -24,6 +24,7 @@ Work in progress.
 * [DEMI](https://github.com/NSACloud/MHR_Research/wiki/DEMI-Texture-Type)
 * [EMI](https://github.com/NSACloud/MHR_Research/wiki/EMI-Texture-Type)
 * [FCM](https://github.com/NSACloud/MHR_Research/wiki/FCM-Texture-Type)
+* [FMS](https://github.com/NSACloud/MHR_Research/wiki/FMS-Texture-Type)
 * [FVM_MSK3 (Fur Map)](https://github.com/NSACloud/MHR_Research/wiki/FVM_MSK3-Texture-Type)
 * [FX](https://github.com/NSACloud/MHR_Research/wiki/FX-Texture-Type)
 * [FX_EMI](https://github.com/NSACloud/MHR_Research/wiki/FX_EMI-Texture-Type)
@@ -36,6 +37,7 @@ Work in progress.
 * [NRMR (Normal Map, Roughness)](https://github.com/NSACloud/MHR_Research/wiki/NRMR-Texture-Type)
 * [NRRT](https://github.com/NSACloud/MHR_Research/wiki/NRRT-Texture-Type)
 * [RCM](https://github.com/NSACloud/MHR_Research/wiki/RCM-Texture-Type)
+* [SEM](https://github.com/NSACloud/MHR_Research/wiki/SEM-Texture-Type)
 * [WEMI](https://github.com/NSACloud/MHR_Research/wiki/WEMI-Texture-Type)
 
 ## Credits
