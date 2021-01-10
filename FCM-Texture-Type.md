@@ -1,16 +1,16 @@
 ![](https://github.com/NSACloud/MHR_Research/blob/main/images/placeholder.png)
 ### Format Types
-`placeholdertype`
+`Bc5Unorm`
 
 ### Channel Info
 | Channel | Function      |
 |---------|---------------|
 | Red     | Unknown       |
 | Green   | Unknown       |
-| Blue    | Unknown       |
-| Alpha   | Unknown       |
+| Blue    | N/A           |
+| Alpha   | N/A           |
 
 ## Notes:
-Placeholder.
+Used with Mizutsune.
 
 Testing needed.
