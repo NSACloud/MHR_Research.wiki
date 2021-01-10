@@ -35,8 +35,8 @@ Work in progress.
 * [NRM (Normal Map)](https://github.com/NSACloud/MHR_Research/wiki/NRM-Texture-Type)
 * [NRMR (Normal Map, Roughness*, AO*)](https://github.com/NSACloud/MHR_Research/wiki/NRMR-Texture-Type)
 * [NRRT (Normal Map, Roughness*, Subsurface*)](https://github.com/NSACloud/MHR_Research/wiki/NRRT-Texture-Type)
-* [RCM] (Unknown)(https://github.com/NSACloud/MHR_Research/wiki/RCM-Texture-Type)
-* [SEM] (IG, GL Emission)(https://github.com/NSACloud/MHR_Research/wiki/SEM-Texture-Type)
+* [RCM (Albedo Replacement*)](https://github.com/NSACloud/MHR_Research/wiki/RCM-Texture-Type)
+* [SEM (IG, GL Emission)](https://github.com/NSACloud/MHR_Research/wiki/SEM-Texture-Type)
 * [WEMI (Weapon Emission)](https://github.com/NSACloud/MHR_Research/wiki/WEMI-Texture-Type)
 
 ## Credits
