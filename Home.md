@@ -1,3 +1,5 @@
+**Visit the MHW Modding Discord:**
+
 [MHW Modding Discord](https://discord.gg/gJwMdhK)
 
 [MHW Modding Wiki](https://github.com/Ezekial711/MonsterHunterWorldModding)
@@ -31,3 +33,9 @@ This is where you can find information on textures types, formats and layouts fo
 * OCC
 * RCM
 * WEMI
+
+## Credits
+
+Thank you to:
+* **[Silvris](https://github.com/Silvris)** - Texture tools
+* **[Ando](https://github.com/Andoryuuta)** - Texture type enums
