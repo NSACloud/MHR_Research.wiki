@@ -16,5 +16,3 @@
 
 ## Notes:
 Used for UI textures. Does not contain mip maps.
-
-Testing needed.
