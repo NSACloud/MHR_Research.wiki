@@ -1,16 +1,22 @@
-![](https://github.com/NSACloud/MHR_Research/blob/main/images/placeholder.png)
+![](https://github.com/NSACloud/MHR_Research/blob/main/images/Type_ALBD.png)
 ### Format Types
-`placeholdertype`
+`Bc1UnormSrgb`
+
+`Bc3UnormSrgb`
+
+`Bc7UnormSrgb`
+
+`Astc6x6UnormSrgb`
 
 ### Channel Info
 | Channel | Function      |
 |---------|---------------|
-| Red     | Unknown       |
-| Green   | Unknown       |
-| Blue    | Unknown       |
-| Alpha   | Unknown       |
+| Red     | Color Red     |
+| Green   | Color Green   |
+| Blue    | Color Blue    |
+| Alpha   | Metallic*     |
 
 ## Notes:
-Placeholder.
+Albedo/color map. Alpha channel is likely metallic.
 
 Testing needed.
