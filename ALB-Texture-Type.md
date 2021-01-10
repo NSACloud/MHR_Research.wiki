@@ -1,16 +1,16 @@
 ![](https://github.com/NSACloud/MHR_Research/blob/main/images/placeholder.png)
 ### Format Types
-`placeholdertype`
+`Bc1UnormSrgb`
 
 ### Channel Info
 | Channel | Function      |
 |---------|---------------|
-| Red     | Unknown       |
-| Green   | Unknown       |
-| Blue    | Unknown       |
-| Alpha   | Unknown       |
+| Red     | Color Red     |
+| Green   | Color Green   |
+| Blue    | Color Blue    |
+| Alpha   | N/A           |  
 
 ## Notes:
-Placeholder.
+ALB is mostly used for skin, it does not use the alpha channel.
 
 Testing needed.
