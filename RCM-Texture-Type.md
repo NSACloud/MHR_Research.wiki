@@ -12,5 +12,3 @@
 
 ## Notes:
 Used on greatsword. Identical to albedo, but parts are colored differently. Used to switch colors when the greatsword is charged.
-
-Testing needed.
