@@ -1,16 +1,12 @@
 ![](https://github.com/NSACloud/MHR_Research/blob/main/images/placeholder.png)
 ### Format Types
-`placeholdertype`
+`Bc4Unorm`
 
 ### Channel Info
-| Channel | Function      |
-|---------|---------------|
-| Red     | Unknown       |
-| Green   | Unknown       |
-| Blue    | Unknown       |
-| Alpha   | Unknown       |
-
+| Channel   | Function      |
+|-----------|---------------|
+| Greyscale | Transparency* |
 ## Notes:
-Placeholder.
+Alpha mask, sets parts of texture to be transparent.
 
 Testing needed.
