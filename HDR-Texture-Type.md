@@ -11,5 +11,5 @@
 | Alpha   | Unknown       |
 
 ## Notes:
-Texture consists of 8 images.
+Texture consists of 6 images.
 Testing needed.
