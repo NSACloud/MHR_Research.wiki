@@ -1,6 +1,6 @@
 ![](https://github.com/NSACloud/MHR_Research/blob/main/images/placeholder.png)
 ### Format Types
-`placeholdertype`
+`Astc6x6UnormSrgb`
 
 ### Channel Info
 | Channel | Function      |
@@ -11,6 +11,6 @@
 | Alpha   | Unknown       |
 
 ## Notes:
-Placeholder.
+Used on insect glaive, might be emission.
 
 Testing needed.
