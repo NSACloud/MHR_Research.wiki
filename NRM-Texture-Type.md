@@ -1,4 +1,4 @@
-![](https://github.com/NSACloud/MHR_Research/blob/main/images/placeholder.png)
+![](https://github.com/NSACloud/MHR_Research/blob/main/images/Type_NRM.png)
 ### Format Types
 `Astc6x6Unorm`
 
