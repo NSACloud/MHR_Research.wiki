@@ -1,4 +1,4 @@
-![](https://github.com/NSACloud/MHR_Research/blob/main/images/placeholder.png)
+![](https://github.com/NSACloud/MHR_Research/blob/main/images/Type_HDR.png)
 ### Format Types
 `R8G8B8A8Unorm`
 
