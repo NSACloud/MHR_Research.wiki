@@ -21,4 +21,3 @@
 ## Notes:
 Albedo with alpha channel as transparency. Used for hair and other transparent textures.
 
-Testing needed.
