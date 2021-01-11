@@ -1,4 +1,4 @@
-![](https://github.com/NSACloud/MHR_Research/blob/main/images/placeholder.png)
+![](https://github.com/NSACloud/MHR_Research/blob/main/images/Type_ALBA.png)
 ### Format Types
 `R8G8B8A8UnormSrgb`
 
@@ -19,6 +19,6 @@
 | Alpha   | Transparency  |
 
 ## Notes:
-Albedo with alpha channel as transparency. Used for hair and decals.
+Albedo with alpha channel as transparency. Used for hair and other transparent textures.
 
 Testing needed.
