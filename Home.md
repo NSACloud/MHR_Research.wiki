@@ -31,13 +31,13 @@ Work in progress.
 * [IAM (UI Textures)](https://github.com/NSACloud/MHR_Research/wiki/IAM-Texture-Type)
 * [MSK1 (Translucency*)](https://github.com/NSACloud/MHR_Research/wiki/MSK1-Texture-Type)
 * [MSK2 (Flow Map)](https://github.com/NSACloud/MHR_Research/wiki/MSK2-Texture-Type)
-* [MSK4 (EFX Color Mask)](https://github.com/NSACloud/MHR_Research/wiki/MSK4-Texture-Type)
+* [MSK4 (EFX Color Mask*)](https://github.com/NSACloud/MHR_Research/wiki/MSK4-Texture-Type)
 * [NRM (Normal Map)](https://github.com/NSACloud/MHR_Research/wiki/NRM-Texture-Type)
 * [NRMR (Normal Map, Roughness*, AO*)](https://github.com/NSACloud/MHR_Research/wiki/NRMR-Texture-Type)
 * [NRRT (Normal Map, Roughness*, Subsurface*)](https://github.com/NSACloud/MHR_Research/wiki/NRRT-Texture-Type)
-* [RCM (Albedo Replacement*)](https://github.com/NSACloud/MHR_Research/wiki/RCM-Texture-Type)
-* [SEM (IG, GL Emission)](https://github.com/NSACloud/MHR_Research/wiki/SEM-Texture-Type)
-* [WEMI (Weapon Emission)](https://github.com/NSACloud/MHR_Research/wiki/WEMI-Texture-Type)
+* [RCM (Albedo Swap*)](https://github.com/NSACloud/MHR_Research/wiki/RCM-Texture-Type)
+* [SEM (IG, GL Emission*)](https://github.com/NSACloud/MHR_Research/wiki/SEM-Texture-Type)
+* [WEMI (Weapon Emission*)](https://github.com/NSACloud/MHR_Research/wiki/WEMI-Texture-Type)
 
 ## Credits
 
