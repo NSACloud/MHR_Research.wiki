@@ -21,7 +21,7 @@ Work in progress.
 * [ALPG (Spritesheet)](https://github.com/NSACloud/MHR_Research/wiki/ALPG-Texture-Type)
 * [CMM (Color Map Mask)](https://github.com/NSACloud/MHR_Research/wiki/CMM-Texture-Type)
 * [CubeMap](https://github.com/NSACloud/MHR_Research/wiki/CubeMap-Texture-Type)
-* [DEMI (Unknown)](https://github.com/NSACloud/MHR_Research/wiki/DEMI-Texture-Type)
+* [DEMI (Emission*)](https://github.com/NSACloud/MHR_Research/wiki/DEMI-Texture-Type)
 * [EMI (Emission)](https://github.com/NSACloud/MHR_Research/wiki/EMI-Texture-Type)
 * [FCM (Unknown)](https://github.com/NSACloud/MHR_Research/wiki/FCM-Texture-Type)
 * [FMS (Unknown)](https://github.com/NSACloud/MHR_Research/wiki/FMS-Texture-Type)
