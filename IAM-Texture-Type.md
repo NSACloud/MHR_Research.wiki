@@ -1,4 +1,4 @@
-![](https://github.com/NSACloud/MHR_Research/blob/main/images/placeholder.png)
+![](https://github.com/NSACloud/MHR_Research/blob/main/images/Type_IAM.png)
 ### Format Types
 `Bc1UnormSrgb`
 
@@ -15,4 +15,4 @@
 | Alpha   | Transparency  |
 
 ## Notes:
-Used for UI textures. Does not contain mip maps.
+Mostly used for UI textures. Does not contain mip maps.
