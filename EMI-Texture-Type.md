@@ -1,16 +1,20 @@
-![](https://github.com/NSACloud/MHR_Research/blob/main/images/placeholder.png)
+![](https://github.com/NSACloud/MHR_Research/blob/main/images/Type_EMI.png)
 ### Format Types
-`placeholdertype`
+`Bc1Unorm`
+`Bc1UnormSrgb`
+`Bc4Unorm`
+`Bc5Unorm`
+`Astc6x6Unorm`
 
 ### Channel Info
 | Channel | Function      |
 |---------|---------------|
-| Red     | Unknown       |
-| Green   | Unknown       |
-| Blue    | Unknown       |
-| Alpha   | Unknown       |
+| Red     | Color Red     |
+| Green   | Color Green   |
+| Blue    | Color Blue    |
+| Alpha   | N/A           |
 
 ## Notes:
-Placeholder.
+Emission texture. The format varies, it can be RGB or greyscale.
 
 Testing needed.
