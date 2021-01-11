@@ -12,5 +12,3 @@
 
 ## Notes:
 Used for animated sprites/efx.
-
-Testing needed.
