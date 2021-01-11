@@ -12,5 +12,3 @@
 
 ## Notes:
 ALB is mostly used for skin, it does not use the alpha channel.
-
-Testing needed.
