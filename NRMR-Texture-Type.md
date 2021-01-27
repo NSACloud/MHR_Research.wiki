@@ -8,10 +8,10 @@
 |---------|---------------|
 | Red     | Normal X      |
 | Green   | Normal Y      |
-| Blue    | Unknown (AO?) |
-| Alpha   | Roughness*     |
+| Blue    | Normal Z      |
+| Alpha   | Roughness    |
 
 ## Notes:
-Normal and roughness map. Blue channel may be ambient occlusion.
+Normal and roughness map.
 
 Testing needed.
