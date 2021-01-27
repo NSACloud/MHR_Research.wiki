@@ -7,7 +7,7 @@
 |---------|---------------|
 | Red     | Normal X      |
 | Green   | Normal Y      |
-| Blue    | Normal Z*     |
+| Blue    | Normal Z     |
 | Alpha   | Unknown       |
 
 ## Notes:
