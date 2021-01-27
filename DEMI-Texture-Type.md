@@ -11,6 +11,6 @@
 | Alpha   | Unknown       |
 
 ## Notes:
-Used on insect glaive, might be emission.
+Detail emission, currently only used on insect glaive.
 
 Testing needed.
