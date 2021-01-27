@@ -9,14 +9,12 @@
 `Astc6x6UnormSrgb`
 
 ### Channel Info
-| Channel | Function      |
-|---------|---------------|
-| Red     | Color Red     |
-| Green   | Color Green   |
-| Blue    | Color Blue    |
-| Alpha   | Metallic*     |
+| Channel | Function          |
+|---------|-------------------|
+| Red     | Color Red         |
+| Green   | Color Green       |
+| Blue    | Color Blue        |
+| Alpha   | Inverse Metallic  |
 
 ## Notes:
-Albedo/color map. Alpha channel is likely metallic.
-
-Testing needed.
+Albedo/color map. Dielectric map, the alpha channel determines the metallic value. The higher the alpha value, the less metallic the surface is.
