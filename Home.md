@@ -26,7 +26,7 @@ Work in progress.
 * [FCM (Unknown)](https://github.com/NSACloud/MHR_Research/wiki/FCM-Texture-Type)
 * [FMS (Unknown)](https://github.com/NSACloud/MHR_Research/wiki/FMS-Texture-Type)
 * [FVM_MSK3 (Fur Velocity Map)](https://github.com/NSACloud/MHR_Research/wiki/FVM_MSK3-Texture-Type)
-* [FX (Unknown)](https://github.com/NSACloud/MHR_Research/wiki/FX-Texture-Type)
+* [FX (Fx Map)](https://github.com/NSACloud/MHR_Research/wiki/FX-Texture-Type)
 * [HDR (Cubemap)](https://github.com/NSACloud/MHR_Research/wiki/HDR-Texture-Type)
 * [IAM (UI Textures)](https://github.com/NSACloud/MHR_Research/wiki/IAM-Texture-Type)
 * [MSK1 (Translucency*)](https://github.com/NSACloud/MHR_Research/wiki/MSK1-Texture-Type)
