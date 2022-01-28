@@ -6,10 +6,10 @@
 ### Channel Info
 | Channel | Function               |
 |---------|------------------------|
-| Red     | Roughness*             |
-| Green   | Normal Y*              |
-| Blue    | Subsurface Scattering* |
-| Alpha   | Normal X*              |
+| Red     | Roughness              |
+| Green   | Normal Y               |
+| Blue    | Translucency           |
+| Alpha   | Normal X               |
 
 ## Notes:
 Normal map, roughness and subsurface. Materials use either NRMR or NRRT, not both.
