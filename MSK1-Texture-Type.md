@@ -5,9 +5,7 @@
 ### Channel Info
 | Channel   | Function      |
 |-----------|---------------|
-| Greyscale | Translucency* |
+| Greyscale | Wind Effect   |
 
 ## Notes:
-Used on foliage, might be translucency.
-
-Testing needed.
+Controls amount of movement caused by wind.
